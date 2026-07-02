@@ -1,0 +1,11 @@
+html {
+    
+}
+
+#ImportTextBox {
+    color: red;
+    width: 300px;
+    padding: 0 0 115px;
+    overflow: auto;
+    
+}

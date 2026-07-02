@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclud-a-list</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <h1>Fish </h1>
+    <p>Gonna make you wonder why you even try</p>
+    <!-- Where you input a saved database if you have one (JSON to save in future?) -->
+    <div id="TextEntry"> 
+        <textarea> </textarea>
+        <button onclick="test()">Import</button>
+    </div>
+    <br>
+    <!-- Where you add properties -->
+    <div id="PropertyAddition"> 
+        <input type="text"> 
+        <button id="PropertyAdditionButton">Add Property</button>
+    </div> 
+    <br>
+    <!-- Where you add items -->
+    <div id="ItemAddition"> 
+        <input type="text"> 
+        <button id="ItemAdditionButton">Add Item</button>
+        <input type="checkbox">Input 1</input>
+        <input type="checkbox">Input 2</input>
+        <input type="checkbox">Input 3</input>
+        <input type="checkbox">Input 4</input>
+        <input type="checkbox">Input 5</input>
+    </div> 
+    <br>
+    <!-- Where you select inclusions/exclusions either for the list -->
+     <br>
+    <div id="ExIncList"> 
+        <p>Include/exclude for list</p>
+        <input type="checkbox">Include</input>
+        <input type="checkbox">Exclude</input>
+        <br>
+        <input type="checkbox">Input 1</input>
+        <input type="checkbox">Input 2</input>
+        <input type="checkbox">Input 3</input>
+        <input type="checkbox">Input 4</input>
+        <input type="checkbox">Input 5</input>
+    </div>
+    <br>
+    <!-- List & update button -->
+    <div id="ItemList">
+        <input type="checkbox">Show full list</input>
+        <br>
+        <button> Apply settings</button>
+        <p> Item 1 </p>
+    </div>
+</body>
+</html>
